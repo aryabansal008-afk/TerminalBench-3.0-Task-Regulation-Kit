@@ -1,6 +1,6 @@
 # TerminalBench 3.0 Task Regulation Kit
 
-This kit does **not** contain a finished task - no actual task materials (instruction.md content, oracle logic, verifier tests) were provided, so nothing here fabricates task-specific content. It gives you:
+This kit does **not** contain a finished task - no actual task materials (instruction.md content, oracle logic, verifier tests) were provided, so nothing here fabricates task specific content. It gives you:
 
 1. **REGULATIONS.md** - the full merged checklist from both source prompts,
    organized by review section, with canonical values where the two prompts
@@ -12,7 +12,7 @@ This kit does **not** contain a finished task - no actual task materials (instru
    a pass/fail worksheet (✅ / ⚠ / ❌) when you actually review a task.
 4. **templates/** - a scaffold matching Doc 2's exact required file manifest,
    with inline comments explaining what Terminus 3 expects in each file.
-   These are placeholders, not real content - fill in per task specifics.
+   These are placeholders, not real content, fill in per task specifics.
 5. **reviewer_recovery/** - This is a *different mode* from the other
    two: docs 1–2 are for authoring/reviewing a task before submission;
    this folder is for responding to reviewer feedback after a rejection.
